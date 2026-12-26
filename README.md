@@ -12,11 +12,13 @@ Pick one of seven real days, then:
 - **Duty manager:** run ground crews and security, and try to beat BWI's actual on-time rate
 - **Tower controller:** also clear every approach, pushback and takeoff
 
+Tap **3D** to see the same day from the control tower, behind any plane, or with a free camera. The 3D view needs WebGL.
+
 `halden.html` is an earlier version at a fictional airport, with a narrated demo of air traffic control radio calls.
 
 ## What is real, and what is not
 
-Flight times, tail numbers, delay causes, weather, runways, taxiways and gate positions come from the sources below. Gate and runway per flight are not in the federal records: gates are assigned within each airline's real concourse, and runways follow the recorded wind. Passenger and crew numbers are estimates. Cargo, private and international flights are not in the federal file.
+Flight times, tail numbers, delay causes, weather, runways, taxiways and gate positions come from the sources below. Gate and runway per flight are not in the federal records: gates are assigned within each airline's real concourse, and runways follow the recorded wind. Passenger and crew numbers are estimates. In 3D, building heights, trees, aircraft shapes and how much sky the clouds cover are estimates too. Cargo, private and international flights are not in the federal file.
 
 ## Data
 
@@ -26,6 +28,7 @@ Flight times, tail numbers, delay causes, weather, runways, taxiways and gate po
 - Aircraft types: [tar1090-db](https://github.com/wiedehopf/tar1090-db)
 - Weather: [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/)
 - Runway use: FAA capacity profile for BWI
+- 3D: [three.js](https://threejs.org) 0.160.1, MIT License
 - Font: Barlow Semi Condensed, SIL Open Font License
 
 ## Build
